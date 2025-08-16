@@ -1,0 +1,40 @@
+/* Custom Style */
+body {
+  scroll-behavior: smooth;
+}
+
+section {
+  padding-top: 80px; /* supaya tidak ketutup navbar */
+}
+
+#home {
+  background: url("images/bg-home.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(45, 55, 66, 0.6); /* overlay biru transparan */
+  z-index: 1;
+}
+
+#home .container {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
